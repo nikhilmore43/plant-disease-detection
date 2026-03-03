@@ -17,6 +17,18 @@ A Deep Learning-based web application that detects plant leaf diseases using Tra
 
 ---
 
+## 📦 Download Trained Model
+
+Due to GitHub file size limitations, the trained model file is hosted separately.
+
+Download here:
+
+[Download best_model.keras](https://drive.google.com/file/d/15kQPeEwJHHPLA3cAS6TFh2HMksyL8SOA/view?usp=drive_link)
+
+Place the file in the project root directory before running the app.
+
+---
+
 ## 🧠 Model Details
 
 - Architecture: InceptionV3 (Transfer Learning)
