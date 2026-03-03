@@ -71,22 +71,23 @@ The model shows strong generalization on unseen test data.
 ---
 
 ## 📂 Project Structure
+
+```
 plant-disease-detection/
 │
 ├── app.py
 ├── train_model.py
 ├── test_model.py
-├── best_model.keras
 ├── requirements.txt
+├── .gitignore
 │
 ├── templates/
-│ └── index.html
+│   └── index.html
 │
 ├── static/
 │
-└── .gitignore
-
-
+└── README.md
+```
 
 ---
 
