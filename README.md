@@ -91,10 +91,50 @@ plant-disease-detection/
 
 ---
 
-## ⚙️ Installation
+## ⚙️ Installation & Setup
 
-Clone the repository:
+### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/plant-disease-detection.git
+git clone https://github.com/nikhilmore43/plant-disease-detection.git
 cd plant-disease-detection
+```
+
+---
+
+### 2️⃣ Create Virtual Environment
+
+```bash
+python -m venv venv
+venv\Scripts\activate   # Windows
+```
+
+---
+
+### 3️⃣ Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+### 4️⃣ Download Trained Model
+
+Download `best_model.keras` from the link above and place it inside the project root directory.
+
+---
+
+### 5️⃣ Run the Application
+
+```bash
+python app.py
+```
+
+Open your browser and go to:
+
+```
+http://127.0.0.1:5000/
+```
+
+---
